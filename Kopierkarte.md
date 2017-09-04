@@ -4,9 +4,9 @@
 Kopierkaten wurden abgegeben:
 * 600 Punkte (Guthaben für das 1. Ausbildungsjahr) 
 
-Die Studierenden können die Karten aufladen:
-2. Jahr 1200 Punkte 
-3. Jahr 1200 Punkte 
+Die Studierenden können die Karten aufladen:  
+2. Jahr 1200 Punkte   
+3. Jahr 1200 Punkte   
 
 Falls die zugesprochene Kopienanzahl nicht reicht, können noch Kopien nachgekauft werden. Preis pro Punkt: 10 Rappen. 
 
