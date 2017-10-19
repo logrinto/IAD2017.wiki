@@ -1,3 +1,5 @@
+## FAQ – Frequently asked questions 
+
 ### Sind die Aufgaben/Situationen der Arbeiten fiktiv oder für reale Kunden?
 Mehrheitlich werden Übungen und Aufgaben gemacht, die einen Realitätsbezug haben, jedoch keine Aufträge sind. Es wird jedoch in gewissen Modulen auch Kunden geben.
 
