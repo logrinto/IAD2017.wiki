@@ -6,3 +6,8 @@
 * P - für Projekte (z.B Projektarbeiten)
 * T - Themen Channels z.B Visual Design, Werbung, Internet
 * X - alle anderen Channels z.B random, memes usw…
+
+
+### Admins
+* Matthias Koch
+* Stefan Huber
