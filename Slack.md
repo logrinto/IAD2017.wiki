@@ -1,5 +1,5 @@
 
-#### Slack-Prefix für Channels (ausser general und random)
+### Slack-Prefix für Channels (ausser general und random)
 * HF - Alles Studiengang betreffende
 * IAD - Alles Interaction Design Relevante
 * M - für Module
