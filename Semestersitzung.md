@@ -31,5 +31,6 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Christof Täschler (offen)
   * Timo Grossenbacher (offen)
   * Jürg Halter (offen)
+  * Sebastian Cremers (offen)
 * Vertretung Studentenschaft
 * Vertretung des Vereins SIMD (Swiss Interactive Media Design)
