@@ -1,4 +1,6 @@
 ## Einladung 
+Gerne laden wir Euch zur Semestersitzung der IAD's mit kleinem Apéro ein. Dieser Anlass soll Euch die Möglichkeit geben, sowohl andere Dozenten kennen zu lernen, wie auch einen Austausch untereinander zu fördern. Es würde uns Freuen, wenn Ihr kommmen könnt.
+
 Datum: Donnerstag 31. Mai 2018  
 Zeit: 18:00–20:00 Uhr  
 Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104, 8005 Zürich
@@ -7,12 +9,27 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
 * Ziele HF2017
 * bisherige Semester
 * kommende Semester
-* Aussenwirkung (HF2019-Klasse)
+* Aussenwirkung & Werbung (HF2019-Klasse)
 * Varia
 
-### Teilnehmer
+### Teilnehmende
 * Dozierende HF IAD
-  * Jonas Schudel
-  * Stefan Huber
+  * Jonas Schudel (Zusage)
+  * Stefan Huber (Zusage)
+  * Hanna Züllig (offen)
+  * Brigitte Lampert (offen)
+  * Urs Bernet (offen)
+  * Jonas Shriqui (offen)
+  * Daniel Frei (offen)
+  * Basil Vogt (offen)
+  * Martin Werren (offen)
+  * Laurent Gachnang (offen)
+  * Ulrike Felsing (offen)
+  * Anneka Beatty (offen)
+  * Michael Scherrer-Kast (offen)
+  * Nadia Holdener (offen)
+  * Christof Täschler (offen)
+  * Timo Grossenbacher (offen)
+  * Jürg Halter (offen)
 * Vertretung Studentenschaft
 * Vertretung des Vereins SIMD (Swiss Interactive Media Design)
