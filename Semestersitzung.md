@@ -1,4 +1,4 @@
-## Semestersitzung IAD
+## Einladung Semestersitzung IAD
 Datum: Donnerstag 31. Mai 2018  
 Zeit: 18:00–20:00 Uhr  
 Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104, 8005 Zürich
