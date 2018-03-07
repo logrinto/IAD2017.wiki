@@ -1,0 +1,19 @@
+
+* Hanna Züllig
+* Brigitte Lampert
+* Urs Bernet
+* Jonas Shriqui
+* Daniel Frei
+* Basil Vogt
+* Martin Werren
+* Laurent Gachnang
+* Ulrike Felsing
+* Anneka Beatty
+* Michael Scherrer-Kast
+* Nadia Holdener
+* Christof Täschler
+* Timo Grossenbacher
+* Jürg Halter
+* Markus Sing
+* Sebastian Cremers
+* Stefan Huber
