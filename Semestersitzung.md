@@ -20,11 +20,11 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Daniel Frei (Absage)
   * Urs Bernet (Zusage)
   * Timo Grossenbacher (Absage)
+  * Basil Vogt (Zusage)
 
   * Hanna Züllig (offen)
   * Brigitte Lampert (offen)
   * Jonas Shriqui (offen)
-  * Basil Vogt (offen)
   * Martin Werren (offen)
   * Laurent Gachnang (offen)
   * Ulrike Felsing (offen)
