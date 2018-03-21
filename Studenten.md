@@ -13,6 +13,52 @@
 * Wolfgang Schoeck
 * Nicole Watrinet
 
+## Gesonderte Aufgaben
+
+### noch offen
+* Marius Becker  
+* Nadia Bendinelli  
+* Stephanie Fuchs  
+* Marc Hatt  
+* Severin Kilchhofer  
+* Matthias Koch
+* Lars Mäder
+* Nils Mäder
+* Tieu Khe Mayer
+* Natasha Ruf
+
+### Projektwoche Github-Admins
+* Pascale Anderegg 
+* Wolfgang Schoeck 
+* Nicole Watrinet 
+
+## Google-Drive
+### 2. Semester
+* Pascale Anderegg
+* Marius Becker
+* Nadia Bendinelli
+
+### 3. Semester
+* Stephanie Fuchs
+* Marc Hatt
+
+### 4. Semester
+* Severin Kilchhofer
+* Matthias Koch
+
+### 5. Semester
+* Lars Mäder
+* Nils Mäder
+* Tieu Khe Mayer
+
+### 6. Semester
+* Natasha Ruf
+* Wolfgang Schoeck
+* Nicole Watrinet
+
+### 1. Semestersitzung
+* Nadia Bendinelli  
+* Matthias Koch
 
 ## Portfolio-Arbeit
 * http://larsmaeder.github.io/portfolio/
