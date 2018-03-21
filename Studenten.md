@@ -56,6 +56,7 @@
 * Wolfgang Schoeck
 * Nicole Watrinet
 
+## Vertretung Studentenschaft Semestersitzung
 ### 1. Semestersitzung
 * Nadia Bendinelli  
 * Matthias Koch
