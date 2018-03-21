@@ -21,11 +21,11 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Urs Bernet (Zusage)
   * Timo Grossenbacher (Absage)
   * Basil Vogt (Zusage)
+  * Martin Werren (Zusage)
 
   * Hanna Züllig (offen)
   * Brigitte Lampert (offen)
   * Jonas Shriqui (offen)
-  * Martin Werren (offen)
   * Laurent Gachnang (offen)
   * Ulrike Felsing (offen)
   * Anneka Beatty (offen)
@@ -34,4 +34,7 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Jürg Halter (offen)
   * Sebastian Cremers (offen)
 * Vertretung Studentenschaft
+  * Matthias Koch
+  * Nadia Bendinelli  
+
 * Vertretung des Vereins SIMD (Swiss Interactive Media Design)
