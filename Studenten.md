@@ -22,10 +22,12 @@
 * Marc Hatt  
 * Severin Kilchhofer  
 * Matthias Koch
-* Lars Mäder
 * Nils Mäder
 * Tieu Khe Mayer
 * Natasha Ruf
+
+### Timeline 
+* Lars Mäder
 
 ### Projektwoche Github-Admins
 * Pascale Anderegg 
