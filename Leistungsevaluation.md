@@ -8,7 +8,7 @@
 * Hat Ihnen der Kurs/das Modul die Möglichkeit gegeben, Neues zu lernen?
 * Haben Sie sich gefordert gefühlt?
 ## Lehrgangspezifisch
-* Haben die Besprechungen den Gestaltungsprozess unterstützt (Begleitung, Unterstützung)?
+* Haben die Besprechungen Ihren (Gestaltungs-)Prozess unterstützt?
 * War der/die Dozent/-in inspirierend, um sich intensiver mit dem Lerninhalt zu beschäftigen?
 ## Gesamteindruck
 * Gesamteindruck
