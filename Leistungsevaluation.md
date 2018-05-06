@@ -1,3 +1,5 @@
+Nachfolgende Fragen werden jeweils zum ende jedes Moduls elektronisch erhoben.
+
 ## Allgemein
 * War der/die Dozent/in gut vorbereitet?
 * Wurde der Semesterplan/Lernzielkatalog eingehalten?
