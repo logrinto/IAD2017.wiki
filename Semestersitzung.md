@@ -7,8 +7,12 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
 
 ### Tranktanden
 * Ziele HF2017
+  * Wohin möchten wir?
 * bisherige Semester
+  * Auswertung 1. Semester
 * kommende Semester
+  * Schulung für Lehrpersonen
+  * Bücher/Lehrmittel verzeichnen
 * Aussenwirkung & Werbung (HF2019-Klasse)
 * Varia
 
