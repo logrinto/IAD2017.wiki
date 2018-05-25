@@ -6,15 +6,28 @@ Zeit: 18:00–20:00 Uhr
 Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104, 8005 Zürich
 
 ### Tranktanden
-* Ziele HF2017
-  * Wohin möchten wir?
-* bisherige Semester
-  * Auswertung 1. Semester
-* kommende Semester
-  * Schulung für Lehrpersonen
-  * Bücher/Lehrmittel verzeichnen
-* Aussenwirkung & Werbung (HF2019-Klasse)
-* Varia
+
+### Tranktanden
+* Begrüssung → JSC/SH
+  * Vorstellungsrunde → alle
+* Ziele Interaction Design Zürich
+  * Ursprüngliche Vision → JSC/SH
+  * Wohin möchten wir? Persönliche Sichtweise/Einschätzung → alle
+* Bisherige Semester
+  * Auswertung 1. Semester → SH
+  * Auswertung Module → alle
+  * Administration/Präsenz im Studiengang → JSC/SH
+* Kommende Semester
+  * Schulung für Lehrpersonen → SH
+  * Bücher/Lehrmittel verzeichnen → SH
+  * Aufgabenstellungen/Bewertungskriterien/Notengebung → JSC
+  * Stand Anerkennungsverfahren durch das SBFI, Lehrgang 2017–2020, Audit 1 → JSC
+* Kommender Lehrgang
+  * IAD 2019 → SH
+  * Aussenwirkung & Werbung (HF2019-Klasse) → JSC/SH
+  * Lehrmittel → SH
+  * Alumni Vereinigung
+* Varia → SH
 
 ### Teilnehmende
 * Dozierende HF IAD
