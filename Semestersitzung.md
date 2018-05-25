@@ -6,8 +6,6 @@ Zeit: 18:00–20:00 Uhr
 Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104, 8005 Zürich
 
 ### Tranktanden
-
-### Tranktanden
 * Begrüssung → JSC/SH
   * Vorstellungsrunde → alle
 * Ziele Interaction Design Zürich
