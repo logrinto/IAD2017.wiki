@@ -13,8 +13,8 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Wohin möchten wir? Persönliche Sichtweise/Einschätzung → alle
 * Bisherige Semester
   * Auswertung 1. Semester → SH
-  * Auswertung Module → alle
   * Rückmeldung Studentenschaft → NB/MK
+  * Auswertung Module → alle
   * Administration/Präsenz im Studiengang → JSC/SH
 * Kommende Semester
   * Schulung für Lehrpersonen → SH
