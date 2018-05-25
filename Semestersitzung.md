@@ -26,19 +26,19 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Timo Grossenbacher (Absage)
   * Basil Vogt (Zusage)
   * Martin Werren (Zusage)
+  * Michael Scherrer-Kast (Absage)
+  * Hanna Züllig (Absage)
+  * Brigitte Lampert (Absage)
 
-  * Hanna Züllig (offen)
-  * Brigitte Lampert (offen)
   * Jonas Shriqui (offen)
   * Laurent Gachnang (offen)
   * Ulrike Felsing (offen)
   * Anneka Beatty (offen)
-  * Michael Scherrer-Kast (offen)
   * Christof Täschler (offen)
   * Jürg Halter (offen)
   * Sebastian Cremers (offen)
 * Vertretung Studentenschaft
-  * Matthias Koch
-  * Nadia Bendinelli  
+  * Matthias Koch (Zusage)
+  * Nadia Bendinelli (Zusage)
 
 * Vertretung des Vereins SIMD (Swiss Interactive Media Design)
