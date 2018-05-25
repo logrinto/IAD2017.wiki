@@ -26,7 +26,7 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * IAD 2019 → SH
   * Aussenwirkung & Werbung (HF2019-Klasse) → JSC/SH
   * Lehrmittel → SH
-  * Alumni Vereinigung
+  * Alumni Vereinigung → SH
 * Varia → SH
 
 ### Teilnehmende
