@@ -14,6 +14,7 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
 * Bisherige Semester
   * Auswertung 1. Semester → SH
   * Auswertung Module → alle
+  * Rückmeldung Studentenschaft → NB/MK
   * Administration/Präsenz im Studiengang → JSC/SH
 * Kommende Semester
   * Schulung für Lehrpersonen → SH
