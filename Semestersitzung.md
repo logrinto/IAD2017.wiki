@@ -43,9 +43,9 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Hanna Züllig (Absage)
   * Brigitte Lampert (Absage)
   * Timo Grossenbacher (Absage)
+  * Laurent Gachnang (Absage)
 
   * Jonas Shriqui (offen)
-  * Laurent Gachnang (offen)
   * Ulrike Felsing (offen)
   * Anneka Beatty (offen)
   * Christof Täschler (offen)
