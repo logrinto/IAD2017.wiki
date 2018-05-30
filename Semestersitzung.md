@@ -35,12 +35,14 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Nadia Holdener (Zusage – ev. einwenig später)
   * Daniel Frei (Absage)
   * Urs Bernet (Zusage)
-  * Timo Grossenbacher (Absage)
   * Basil Vogt (Zusage)
   * Martin Werren (Zusage)
+  * Sebastian Cremers (Zusage)
+
   * Michael Scherrer-Kast (Absage)
   * Hanna Züllig (Absage)
   * Brigitte Lampert (Absage)
+  * Timo Grossenbacher (Absage)
 
   * Jonas Shriqui (offen)
   * Laurent Gachnang (offen)
@@ -48,7 +50,6 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Anneka Beatty (offen)
   * Christof Täschler (offen)
   * Jürg Halter (offen)
-  * Sebastian Cremers (offen)
 * Vertretung Studentenschaft
   * Matthias Koch (Zusage)
   * Nadia Bendinelli (Zusage)
