@@ -33,7 +33,6 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Jonas Schudel (Zusage)
   * Stefan Huber (Zusage)
   * Nadia Holdener (Zusage – ev. einwenig später)
-  * Daniel Frei (Absage)
   * Basil Vogt (Zusage)
   * Martin Werren (Zusage)
   * Sebastian Cremers (Zusage)
@@ -44,6 +43,7 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Brigitte Lampert (Absage)
   * Timo Grossenbacher (Absage)
   * Laurent Gachnang (Absage)
+  * Daniel Frei (Absage)
 
   * Jonas Shriqui (offen)
   * Ulrike Felsing (offen)
