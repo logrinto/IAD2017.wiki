@@ -57,4 +57,4 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
 * Vertretung des Vereins SIMD (Swiss Interactive Media Design)
 
 
-[→ Protokoll](https://etherpad.gnome.org/p/IAD2017%E2%80%93Semestersitzung%E2%80%932018-05-31)
+[→ Protokoll](https://etherpad.gnome.org/p/IAD2017-Semestersitzung-2018-05-31)
