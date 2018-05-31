@@ -26,7 +26,7 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Aussenwirkung & Werbung (HF2019-Klasse) → JSC/SH
   * Lehrmittel → SH
   * Alumni Vereinigung → SH
-* Varia → SH
+* Varia → alle
 
 ### Teilnehmende
 * Dozierende HF IAD
@@ -34,11 +34,11 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Stefan Huber (Zusage)
   * Nadia Holdener (Zusage – ev. einwenig später)
   * Daniel Frei (Absage)
-  * Urs Bernet (Zusage)
   * Basil Vogt (Zusage)
   * Martin Werren (Zusage)
   * Sebastian Cremers (Zusage)
 
+  * Urs Bernet (Absage)
   * Michael Scherrer-Kast (Absage)
   * Hanna Züllig (Absage)
   * Brigitte Lampert (Absage)
