@@ -35,9 +35,9 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Nadia Holdener (Zusage – ev. einwenig später)
   * Basil Vogt (Zusage)
   * Martin Werren (Zusage)
-  * Sebastian Cremers (Zusage)
   * Christof Täschler (Zusage)
 
+  * Sebastian Cremers (Absage)
   * Urs Bernet (Absage)
   * Michael Scherrer-Kast (Absage)
   * Hanna Züllig (Absage)
