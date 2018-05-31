@@ -36,6 +36,7 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Basil Vogt (Zusage)
   * Martin Werren (Zusage)
   * Sebastian Cremers (Zusage)
+  * Christof Täschler (Zusage)
 
   * Urs Bernet (Absage)
   * Michael Scherrer-Kast (Absage)
@@ -48,7 +49,6 @@ Ort: Sitzungszimmer 110, Schule für Gestaltung Zürich, Ausstellungsstrasse 104
   * Jonas Shriqui (offen)
   * Ulrike Felsing (offen)
   * Anneka Beatty (offen)
-  * Christof Täschler (offen)
   * Jürg Halter (offen)
 * Vertretung Studentenschaft
   * Matthias Koch (Zusage)
