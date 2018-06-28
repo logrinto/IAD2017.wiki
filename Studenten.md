@@ -57,7 +57,7 @@ touch ./nicole/.gitkeep
 ```
 [
   {
-    "short": "pascal",
+    "short": "pascale",
     "name": "Pascale Anderegg"
   },
   {
@@ -65,11 +65,11 @@ touch ./nicole/.gitkeep
     "name": "Marius Becker"
   },
   {
-    "short": "nadi",
+    "short": "nadia",
     "name": "Nadia Bendinelli"
   },
   {
-    "short": "stephani",
+    "short": "stephanie",
     "name": "Stephanie Fuchs"
   },
   {
@@ -77,7 +77,7 @@ touch ./nicole/.gitkeep
     "name": "Marc Hatt"
   },
   {
-    "short": "severi",
+    "short": "severin",
     "name": "Severin Kilchhofer"
   },
   {
@@ -97,7 +97,7 @@ touch ./nicole/.gitkeep
     "name": "Tieu Khe Mayer"
   },
   {
-    "short": "natash",
+    "short": "natasha",
     "name": "Natasha Ruf"
   },
   {
