@@ -13,7 +13,7 @@
 * Wolfgang Schoeck
 * Nicole Watrinet
 
-
+## cmd
 ```
 mkdir pascale
 mkdir marius
@@ -42,6 +42,73 @@ touch ./tieu/.gitkeep
 touch ./natasha/.gitkeep
 touch ./wolfgang/.gitkeep
 touch ./nicole/.gitkeep
+```
+
+## JSON
+[Handlebars Templates](http://tryhandlebarsjs.com/)
+```
+  {{#each this}}
+    <li>{{short}}</li>
+  {{/each}}
+```
+
+
+
+```
+[
+  {
+    "short": "pascal",
+    "name": "Pascale Anderegg"
+  },
+  {
+    "short": "marius",
+    "name": "Marius Becker"
+  },
+  {
+    "short": "nadi",
+    "name": "Nadia Bendinelli"
+  },
+  {
+    "short": "stephani",
+    "name": "Stephanie Fuchs"
+  },
+  {
+    "short": "marc",
+    "name": "Marc Hatt"
+  },
+  {
+    "short": "severi",
+    "name": "Severin Kilchhofer"
+  },
+  {
+    "short": "matthias",
+    "name": "Matthias Koch"
+  },
+  {
+    "short": "lars",
+    "name": "Lars Mäder"
+  },
+  {
+    "short": "nils",
+    "name": "Nils Mäder"
+  },
+  {
+    "short": "tieu",
+    "name": "Tieu Khe Mayer"
+  },
+  {
+    "short": "natash",
+    "name": "Natasha Ruf"
+  },
+  {
+    "short": "wolfgang",
+    "name": "Wolfgang Schoeck"
+  },
+  {
+    "short": "nicole",
+    "name": "Nicole Watrinet"
+  }
+]
 ```
 
 ## Gesonderte Aufgaben
