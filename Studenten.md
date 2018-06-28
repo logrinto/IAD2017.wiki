@@ -13,6 +13,23 @@
 * Wolfgang Schoeck
 * Nicole Watrinet
 
+
+```
+mkdir pascale
+mkdir marius
+mkdir nadia
+mkdir stephanie
+mkdir marc
+mkdir severin
+mkdir matthias
+mkdir lars
+mkdir nils
+mkdir tieu
+mkdir natasha
+mkdir wolfgang
+mkdir nicole
+```
+
 ## Gesonderte Aufgaben
 
 ### noch offen
