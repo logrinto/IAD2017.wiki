@@ -28,6 +28,20 @@ mkdir tieu
 mkdir natasha
 mkdir wolfgang
 mkdir nicole
+
+touch ./pascale/.gitkeep
+touch ./marius/.gitkeep
+touch ./nadia/.gitkeep
+touch ./stephanie/.gitkeep
+touch ./marc/.gitkeep
+touch ./severin/.gitkeep
+touch ./matthias/.gitkeep
+touch ./lars/.gitkeep
+touch ./nils/.gitkeep
+touch ./tieu/.gitkeep
+touch ./natasha/.gitkeep
+touch ./wolfgang/.gitkeep
+touch ./nicole/.gitkeep
 ```
 
 ## Gesonderte Aufgaben
