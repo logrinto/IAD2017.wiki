@@ -7,9 +7,9 @@ Rudolf
 23.56 mm
 
 ## Kegelgrössen
-1 Cicero = 4.51165812456 mm
-32 Cicero = 144.373059986 mm
-12 Cicero = 54.13989749 5mm
+* 1 Cicero = 4.51165812456 mm
+* 32 Cicero = 144.373059986 mm
+* 12 Cicero = 54.13989749 5mm
 
 ## Pro Person
 * 1 Buchstabe 32 Cicero
