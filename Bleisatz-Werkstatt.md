@@ -1,5 +1,8 @@
 Rudolf
+## Papier
 * Maximal A3  
+
+## Mögliche Materialien
 * MDF, Eichenholz, Buche, Plexi, Karton
 
 ## Kegelhöhe
