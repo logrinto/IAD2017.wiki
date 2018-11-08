@@ -1,7 +1,6 @@
 ## Namen
 * Pascale Anderegg  
 * Marius Becker  
-* Nadia Bendinelli  
 * Stephanie Fuchs  
 * Marc Hatt  
 * Severin Kilchhofer  
@@ -12,12 +11,12 @@
 * Natasha Ruf
 * Wolfgang Schoeck
 * Nicole Watrinet
+* ~~Nadia Bendinelli~~
 
 ## cmd
 ```
 mkdir pascale
 mkdir marius
-mkdir nadia
 mkdir stephanie
 mkdir marc
 mkdir severin
@@ -31,7 +30,6 @@ mkdir nicole
 
 touch ./pascale/.gitkeep
 touch ./marius/.gitkeep
-touch ./nadia/.gitkeep
 touch ./stephanie/.gitkeep
 touch ./marc/.gitkeep
 touch ./severin/.gitkeep
@@ -63,10 +61,6 @@ touch ./nicole/.gitkeep
   {
     "short": "marius",
     "name": "Marius Becker"
-  },
-  {
-    "short": "nadia",
-    "name": "Nadia Bendinelli"
   },
   {
     "short": "stephanie",
