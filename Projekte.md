@@ -1,0 +1,28 @@
+## Code & design · Uhr
+* [Pascale Anderegg](https://github.com/pascaleva/abstractwatch/tree/gh-pages)
+* [Marius Becker](https://github.com/mariusbecker/clockworkorange)
+* [Stefanie Fuchs](https://github.com/stfffchs/p5.js-clock-tree)
+* [Marc Hatt](https://github.com/marc-hatt/p5-clockwerk_morpher/tree/gh-pages)
+* [Severin Kilchhofer](https://github.com/severinkilchhofer/swiss-watchface)
+* [Matthias Koch](https://github.com/matthiasmeierkoch/creativewatch)
+* [Lars Mäder](https://github.com/larsmaeder/p5.clock)
+* [Nils Mäder](https://github.com/NMA93/p5_watch)
+* [Tieu Khe Mayer](https://github.com/tioemayer/clock)
+* [Natasha Ruf](https://github.com/natasharuf/watches)
+* [Wolfgang Schoeck](https://github.com/wschoeck/Watch)
+* [Nicole Watrinet](https://github.com/niciwatri/code-design-uhr)
+
+
+## Code & design · Wetter App 
+* [Pascale Anderegg](https://github.com/pascaleva/weatherapp)
+* [Marius Becker](https://github.com/mariusbecker/wetterfenster)
+* [Stefanie Fuchs](https://github.com/stfffchs/p5.weather)
+* [Marc Hatt](https://github.com/marc-hatt/p5.weather.waves)
+* [Severin Kilchhofer](https://github.com/severinkilchhofer/p5-weather-app)
+* [Matthias Koch](https://github.com/matthiasmeierkoch/weatherapp)
+* [Lars Mäder](https://github.com/larsmaeder/p5.weather)
+* [Nils Mäder](https://github.com/NMA93/weatherp5)
+* [Tieu Khe Mayer](https://github.com/tioemayer/wind/tree/gh-pages)
+* [Natasha Ruf](https://github.com/natasharuf/weather)
+* [Wolfgang Schoeck](https://github.com/wschoeck/weather)
+* [Nicole Watrinet](https://github.com/niciwatri/weather5p)
